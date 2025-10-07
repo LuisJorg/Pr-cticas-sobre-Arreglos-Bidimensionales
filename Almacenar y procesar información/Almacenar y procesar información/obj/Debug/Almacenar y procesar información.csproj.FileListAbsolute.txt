@@ -1,0 +1,7 @@
+C:\Users\pc\source\repos\Almacenar y procesar información\Almacenar y procesar información\bin\Debug\Almacenar y procesar información.exe.config
+C:\Users\pc\source\repos\Almacenar y procesar información\Almacenar y procesar información\bin\Debug\Almacenar y procesar información.exe
+C:\Users\pc\source\repos\Almacenar y procesar información\Almacenar y procesar información\bin\Debug\Almacenar y procesar información.pdb
+C:\Users\pc\source\repos\Almacenar y procesar información\Almacenar y procesar información\obj\Debug\Almacenar y procesar información.csproj.AssemblyReference.cache
+C:\Users\pc\source\repos\Almacenar y procesar información\Almacenar y procesar información\obj\Debug\Almacenar y procesar información.csproj.CoreCompileInputs.cache
+C:\Users\pc\source\repos\Almacenar y procesar información\Almacenar y procesar información\obj\Debug\Almacenar y procesar información.exe
+C:\Users\pc\source\repos\Almacenar y procesar información\Almacenar y procesar información\obj\Debug\Almacenar y procesar información.pdb
